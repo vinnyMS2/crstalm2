@@ -146,7 +146,6 @@
     <Compile Include="Config.designer.cs">
       <DependentUpon>Config.cs</DependentUpon>
     </Compile>
-    <Compile Include="MirControls\MirGameShopCell.cs" />
     <Compile Include="MirControls\MirAmountBox.cs" />
     <Compile Include="MirControls\MirAnimatedButton.cs" />
     <Compile Include="MirControls\MirAnimatedControl.cs" />
@@ -179,13 +178,9 @@
     <Compile Include="MirObjects\UserObject.cs" />
     <Compile Include="MirScenes\Dialogs\ChatNoticeDialog.cs" />
     <Compile Include="MirScenes\Dialogs\ChatOptionDialog.cs" />
-    <Compile Include="MirScenes\Dialogs\HelpDialog.cs" />
-    <Compile Include="MirScenes\Dialogs\MailDialogs.cs" />
-    <Compile Include="MirScenes\Dialogs\RankingDialog.cs" />
     <Compile Include="MirScenes\GameScene.cs" />
     <Compile Include="MirScenes\LoginScene.cs" />
     <Compile Include="MirNetwork\Network.cs" />
-    <Compile Include="MirScenes\Dialogs\QuestDialogs.cs" />
     <Compile Include="MirScenes\SelectScene.cs" />
     <Compile Include="MirSounds\SoundLibrary.cs" />
     <Compile Include="MirSounds\SoundManager.cs" />

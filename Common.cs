@@ -38,16 +38,6 @@ public enum GMOptions : byte
     Superman = 0x0004
 }
 
-public enum AwakeType : byte
-{
-    None = 0,
-    DC,
-    MC,
-    SC,
-    AC,
-    MAC,
-    HPMP,
-}
 
 [Flags]
 public enum LevelEffects : byte
@@ -107,32 +97,6 @@ public enum RefinedValue : byte
     SC = 3,
 }
 
-public enum QuestType : byte
-{
-    General = 0,
-    Daily = 1,
-    Repeatable = 2,
-    Story = 3
-}
-
-public enum QuestIcon : byte
-{
-    None = 0,
-    QuestionWhite = 1,
-    ExclamationYellow = 2,
-    QuestionYellow = 3,
-    ExclamationBlue = 5,
-    QuestionBlue = 6,
-    ExclamationGreen = 7,
-    QuestionGreen = 8
-}
-
-public enum QuestState : byte
-{
-    Add,
-    Update,
-    Remove
-}
 
 public enum DefaultNPCType : byte
 {
@@ -148,22 +112,6 @@ public enum DefaultNPCType : byte
     OnFinishQuest,
     Daily,
     TalkMonster
-}
-
-public enum IntelligentCreatureType : byte
-{
-    None = 99,
-    BabyPig = 0,
-    Chick = 1,
-    Kitten = 2,
-    BabySkeleton = 3,
-    Baekdon = 4,
-    Wimaen = 5,
-    BlackKitten = 6,
-    BabyDragon = 7,
-    OlympicFlame = 8,
-    BabySnowMan = 9,
-    Frog = 10
 }
 
 //6 blank mob files
@@ -1250,12 +1198,6 @@ public enum ServerPacketIds : short
     StoreItem,
     SplitItem,
     SplitItem1,
-    DepositRefineItem,
-    RetrieveRefineItem,
-    RefineCancel,
-    RefineItem,
-    DepositTradeItem,
-    RetrieveTradeItem,
     UseItem,
     DropItem,
     PlayerUpdate,
@@ -1284,7 +1226,6 @@ public enum ServerPacketIds : short
     ObjectDied,
     ColourChanged,
     ObjectColourChanged,
-    ObjectGuildNameChanged,
     GainExperience,
     LevelChanged,
     ObjectLeveled,
@@ -1304,10 +1245,6 @@ public enum ServerPacketIds : short
     NPCSell,
     NPCRepair,
     NPCSRepair,
-    NPCRefine,
-    NPCCheckRefine,
-    NPCCollectRefine,
-    NPCReplaceWedRing,
     NPCStorage,
     SellItem,
     RepairItem,
@@ -1320,7 +1257,6 @@ public enum ServerPacketIds : short
     MagicCast,
     ObjectMagic,
     ObjectEffect,
-    RangeAttack,
     Pushed,
     ObjectPushed,
     ObjectName,
@@ -1335,7 +1271,6 @@ public enum ServerPacketIds : short
     SpellToggle,
     ObjectHealth,
     MapEffect,
-    ObjectRangeAttack,
     AddBuff,
     RemoveBuff,
     ObjectHidden,
@@ -1345,98 +1280,24 @@ public enum ServerPacketIds : short
     ObjectDash,
     UserDashFail,
     ObjectDashFail,
-    NPCConsign,
-    NPCMarket,
-    NPCMarketPage,
-    ConsignItem,
-    MarketFail,
-    MarketSuccess,
     ObjectSitDown,
-    InTrapRock,
     BaseStatsInfo,
     UserName,
     ChatItemStats,
-    GuildNoticeChange,
-    GuildMemberChange,
-    GuildStatus,
-    GuildInvite,
-    GuildExpGain,
-    GuildNameRequest,
-    GuildStorageGoldChange,
-    GuildStorageItemChange,
-    GuildStorageList,
-    GuildRequestWar,
     DefaultNPC,
     NPCUpdate,
-    MarriageRequest,
-    DivorceRequest,
-    MentorRequest,
-    TradeRequest,
-    TradeAccept,
-    TradeGold,
-    TradeItem,
-    TradeConfirm,
-    TradeCancel,
     MountUpdate,
     EquipSlotItem,
-    FishingUpdate,
-    ChangeQuest,
-    CompleteQuest,
-    ShareQuest,
-    NewQuestInfo,
-    GainedQuestItem,
-    DeleteQuestItem,
-    CancelReincarnation,
-    RequestReincarnation,
     UserBackStep,
     ObjectBackStep,
     UserDashAttack,
     ObjectDashAttack,
     UserAttackMove,
-    CombineItem,
-    ItemUpgraded,
-    SetConcentration,
-    SetObjectConcentration,
-    SetElemental,
-    SetObjectElemental,
-    RemoveDelayedExplosion,
     ObjectDeco,
     ObjectSneaking,
     ObjectLevelEffects,
-    SetBindingShot,
     SendOutputMessage,
-
-    NPCAwakening,
-    NPCDisassemble,
-    NPCDowngrade,
-    NPCReset,
-    AwakeningNeedMaterials,
-    AwakeningLockedItem,
-    Awakening,
-
-    ReceiveMail,
-    MailLockedItem,
-    MailSendRequest,
-    MailSent,
-    ParcelCollected,
-    MailCost,
-	ResizeInventory,
-    NewIntelligentCreature,
-    UpdateIntelligentCreatureList,
-    IntelligentCreatureEnableRename,
-    IntelligentCreaturePickup,
-    NPCPearlGoods,
-
     TransformUpdate,
-    FriendUpdate,
-    LoverUpdate,
-    MentorUpdate,
-    GuildBuffList,
-    NPCRequestInput,
-    GameShopInfo,
-    GameShopStock,
-    ProfessionData,
-    RecipeData,
 }
 
 public enum ClientPacketIds : short
@@ -1466,25 +1327,14 @@ public enum ClientPacketIds : short
     SplitItem,
     UseItem,
     DropItem,
-    DepositRefineItem,
-    RetrieveRefineItem,
-    RefineCancel,
-    RefineItem,
-    CheckRefine,
-    ReplaceWedRing,
-    DepositTradeItem,
-    RetrieveTradeItem,
     DropGold,
     PickUp,
     Inspect,
     ChangeAMode,
     ChangePMode,
-    ChangeTrade,
     Attack,
-    RangeAttack,
     Harvest,
     CallNPC,
-    TalkMonsterNPC,
     BuyItem,
     SellItem,
     RepairItem,
@@ -1498,98 +1348,12 @@ public enum ClientPacketIds : short
     GroupInvite,
     TownRevive,
     SpellToggle,
-    ConsignItem,
-    MarketSearch,
-    MarketRefresh,
-    MarketPage,
-    MarketBuy,
-    MarketGetBack,
     RequestUserName,
     RequestChatItem,
-    EditGuildMember,
-    EditGuildNotice,
-    GuildInvite,
-    GuildNameReturn,
-    RequestGuildInfo,
-    GuildStorageGoldChange,
-    GuildStorageItemChange,
-    GuildWarReturn,
-    MarriageRequest,
-    MarriageReply,
-    ChangeMarriage,
-    DivorceRequest,
-    DivorceReply,
-    AddMentor,
-    MentorReply,
-    AllowMentor,
-    CancelMentor,
-    TradeRequest,
-    TradeReply,
-    TradeGold,
-    TradeConfirm,
-    TradeCancel,
     EquipSlotItem,
-    FishingCast,
-    FishingChangeAutocast,
-    AcceptQuest,
-    FinishQuest,
-    AbandonQuest,
-    ShareQuest,
-
-    AcceptReincarnation,
-    CancelReincarnation,
-    CombineItem,
-
-    SetConcentration,
-    AwakeningNeedMaterials,
-    AwakeningLockedItem,
-    Awakening,
-    DisassembleItem,
-    DowngradeAwakening,
-    ResetAddedItem,
-
-    SendMail,
-    ReadMail,
-    CollectParcel,
-    DeleteMail,
-    LockMail,
-    MailLockedItem,
-    MailCost,
-
-    UpdateIntelligentCreature,
-    IntelligentCreaturePickup,
-
-    AddFriend,
-    RemoveFriend,
-    RefreshFriends,
-    AddMemo,
-    GuildBuffUpdate,
-    NPCConfirmInput,
-    GameshopBuy,
-
-    ReportIssue
 }
 
-public enum ConquestType : byte
-{
-    Request = 0,
-    Auto = 1,
-    Forced = 2,
-}
-
-public enum ConquestGame : byte
-{
-    CapturePalace = 0,
-    KingOfHill = 1,
-    Random = 2,
-    Classic = 3,
-}public enum ProfType : byte
-{
-    Mining = 0,
-    Gatherig = 1,
-    Fishing = 2,
-    Crafting = 3,
-}public class InIReader
+public class InIReader
 {
     #region Fields
     private readonly List<string> _contents;
@@ -3877,579 +3641,6 @@ public class ClientMagic
    
 }
 
-public class ClientAuction
-{
-    public ulong AuctionID;
-    public UserItem Item;
-    public string Seller = string.Empty;
-    public uint Price;
-    public DateTime ConsignmentDate;
-
-    public ClientAuction()
-    {
-        
-    }
-    public ClientAuction(BinaryReader reader)
-    {
-        AuctionID = reader.ReadUInt64();
-        Item = new UserItem(reader);
-        Seller = reader.ReadString();
-        Price = reader.ReadUInt32();
-        ConsignmentDate = DateTime.FromBinary(reader.ReadInt64());
-    }
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(AuctionID);
-        Item.Save(writer);
-        writer.Write(Seller);
-        writer.Write(Price);
-        writer.Write(ConsignmentDate.ToBinary());
-    }
-}
-
-public class ClientQuestInfo
-{
-    public int Index;
-
-    public uint NPCIndex;
-
-    public string Name, Group;
-    public List<string> Description = new List<string>();
-    public List<string> TaskDescription = new List<string>();
-    public List<string> CompletionDescription = new List<string>(); 
-
-    public int MinLevelNeeded, MaxLevelNeeded;
-    public int QuestNeeded;
-    public RequiredClass ClassNeeded;
-
-    public QuestType Type;
-
-    public uint RewardGold;
-    public uint RewardExp;
-    public uint RewardCredit;
-    public List<QuestItemReward> RewardsFixedItem = new List<QuestItemReward>();
-    public List<QuestItemReward> RewardsSelectItem = new List<QuestItemReward>();
-
-    public uint FinishNPCIndex;
-
-    public bool SameFinishNPC
-    {
-        get { return NPCIndex == FinishNPCIndex; }
-    }
-
-    public ClientQuestInfo() { }
-
-    public ClientQuestInfo(BinaryReader reader)
-    {
-        Index = reader.ReadInt32();
-        NPCIndex = reader.ReadUInt32();
-        Name = reader.ReadString();
-        Group = reader.ReadString();
-
-        int count = reader.ReadInt32();
-        for (int i = 0; i < count; i++)
-            Description.Add(reader.ReadString());
-
-        count = reader.ReadInt32();
-        for (int i = 0; i < count; i++)
-            TaskDescription.Add(reader.ReadString());
-
-        count = reader.ReadInt32();
-        for (int i = 0; i < count; i++)
-            CompletionDescription.Add(reader.ReadString());
-
-        MinLevelNeeded = reader.ReadInt32();
-        MaxLevelNeeded = reader.ReadInt32();
-        QuestNeeded = reader.ReadInt32();
-        ClassNeeded = (RequiredClass)reader.ReadByte();
-        Type = (QuestType)reader.ReadByte();
-        RewardGold = reader.ReadUInt32();
-        RewardExp = reader.ReadUInt32();
-        RewardCredit = reader.ReadUInt32();
-
-        count = reader.ReadInt32();
-
-        for (int i = 0; i < count; i++ )
-            RewardsFixedItem.Add(new QuestItemReward(reader));
-
-        count = reader.ReadInt32();
-
-        for (int i = 0; i < count; i++)
-            RewardsSelectItem.Add(new QuestItemReward(reader));
-
-        FinishNPCIndex = reader.ReadUInt32();
-    }
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(Index);
-        writer.Write(NPCIndex);
-        writer.Write(Name);
-        writer.Write(Group);
-
-        writer.Write(Description.Count);
-        for (int i = 0; i < Description.Count; i++)
-            writer.Write(Description[i]);
-
-        writer.Write(TaskDescription.Count);
-        for (int i = 0; i < TaskDescription.Count; i++)
-            writer.Write(TaskDescription[i]);
-
-        writer.Write(CompletionDescription.Count);
-        for (int i = 0; i < CompletionDescription.Count; i++)
-            writer.Write(CompletionDescription[i]);
-
-        writer.Write(MinLevelNeeded);
-        writer.Write(MaxLevelNeeded);
-        writer.Write(QuestNeeded);
-        writer.Write((byte)ClassNeeded);
-        writer.Write((byte)Type);
-        writer.Write(RewardGold);
-        writer.Write(RewardExp);
-        writer.Write(RewardCredit);
-
-        writer.Write(RewardsFixedItem.Count);
-
-        for (int i = 0; i < RewardsFixedItem.Count; i++)
-            RewardsFixedItem[i].Save(writer);
-
-        writer.Write(RewardsSelectItem.Count);
-
-        for (int i = 0; i < RewardsSelectItem.Count; i++)
-            RewardsSelectItem[i].Save(writer);
-
-        writer.Write(FinishNPCIndex);
-    }
-
-    public QuestIcon GetQuestIcon(bool taken = false, bool completed = false)
-    {
-        QuestIcon icon = QuestIcon.None;
-
-        switch (Type)
-        {
-            case QuestType.General:
-            case QuestType.Repeatable:
-                if (completed)
-                    icon = QuestIcon.QuestionYellow;
-                else if (taken)
-                    icon = QuestIcon.QuestionWhite;
-                else
-                    icon = QuestIcon.ExclamationYellow;
-                break;
-            case QuestType.Daily:
-                if (completed)
-                    icon = QuestIcon.QuestionBlue;
-                else if (taken)
-                    icon = QuestIcon.QuestionWhite;
-                else
-                    icon = QuestIcon.ExclamationBlue;
-                break;
-            case QuestType.Story:
-                if (completed)
-                    icon = QuestIcon.QuestionGreen;
-                else if (taken)
-                    icon = QuestIcon.QuestionWhite;
-                else
-                    icon = QuestIcon.ExclamationGreen;
-                break;
-        }
-
-        return icon;
-    }
-}
-
-public class ClientQuestProgress
-{
-    public int Id;
-
-    public ClientQuestInfo QuestInfo;
-
-    public List<string> TaskList = new List<string>();
-
-    public bool Taken;
-    public bool Completed;
-    public bool New;
-
-    public QuestIcon Icon
-    {
-        get 
-        {
-            return QuestInfo.GetQuestIcon(Taken, Completed); 
-        }
-    }
-
-    public ClientQuestProgress(){ }
-
-    public ClientQuestProgress(BinaryReader reader)
-    {
-        Id = reader.ReadInt32();
-
-        int count = reader.ReadInt32();
-
-        for (int i = 0; i < count; i++)
-            TaskList.Add(reader.ReadString());
-
-        Taken = reader.ReadBoolean();
-        Completed = reader.ReadBoolean();
-        New = reader.ReadBoolean();
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(Id);
-
-        writer.Write(TaskList.Count);
-
-        for (int i = 0; i < TaskList.Count; i++)
-            writer.Write(TaskList[i]);
-
-        writer.Write(Taken);
-        writer.Write(Completed);
-        writer.Write(New);
-    }
-}
-
-public class QuestItemReward
-{
-    public ItemInfo Item;
-    public uint Count = 1;
-
-    public QuestItemReward() { }
-
-    public QuestItemReward(BinaryReader reader)
-    {
-        Item = new ItemInfo(reader);
-        Count = reader.ReadUInt32();
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        Item.Save(writer);
-        writer.Write(Count);
-    }
-}
-
-public class ClientMail
-{
-    public ulong MailID;
-    public string SenderName;
-    public string Message;
-    public bool Opened, Locked, CanReply, Collected;
-
-    public DateTime DateSent;
-
-    public uint Gold;
-    public List<UserItem> Items = new List<UserItem>();
-
-    public ClientMail() { }
-
-    public ClientMail(BinaryReader reader)
-    {
-        MailID = reader.ReadUInt64();
-        SenderName = reader.ReadString();
-        Message = reader.ReadString();
-        Opened = reader.ReadBoolean();
-        Locked = reader.ReadBoolean();
-        CanReply = reader.ReadBoolean();
-        Collected = reader.ReadBoolean();
-
-        DateSent = DateTime.FromBinary(reader.ReadInt64());
-
-        Gold = reader.ReadUInt32();
-        int count = reader.ReadInt32();
-
-        for (int i = 0; i < count; i++)
-            Items.Add(new UserItem(reader));
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(MailID);
-        writer.Write(SenderName);
-        writer.Write(Message);
-        writer.Write(Opened);
-        writer.Write(Locked);
-        writer.Write(CanReply);
-        writer.Write(Collected);
-
-        writer.Write(DateSent.ToBinary());
-
-        writer.Write(Gold);
-        writer.Write(Items.Count);
-
-        for (int i = 0; i < Items.Count; i++)
-            Items[i].Save(writer);
-    }
-}
-
-public class ClientFriend
-{
-    public int Index;
-    public string Name;
-    public string Memo = "";
-    public bool Blocked;
-
-    public bool Online;
-
-    public ClientFriend() { }
-
-    public ClientFriend(BinaryReader reader)
-    {
-        Index = reader.ReadInt32();
-        Name = reader.ReadString();
-        Memo = reader.ReadString();
-        Blocked = reader.ReadBoolean();
-
-        Online = reader.ReadBoolean();
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(Index);
-        writer.Write(Name);
-        writer.Write(Memo);
-        writer.Write(Blocked);
-
-        writer.Write(Online);
-    }
-}
-
-
-public enum IntelligentCreaturePickupMode : byte
-{
-    Automatic = 0,
-    SemiAutomatic = 1,
-}
-
-public class IntelligentCreatureRules
-{
-    public int MinimalFullness = 1;
-
-    public bool MousePickupEnabled = false;
-    public int MousePickupRange = 0;
-    public bool AutoPickupEnabled = false;
-    public int AutoPickupRange = 0;
-    public bool SemiAutoPickupEnabled = false;
-    public int SemiAutoPickupRange = 0;
-
-    public bool CanProduceBlackStone = false;
-
-    public string Info = "";
-    public string Info1 = "";
-    public string Info2 = "";
-
-    public IntelligentCreatureRules()
-    {
-    }
-
-    public IntelligentCreatureRules(BinaryReader reader)
-    {
-        MinimalFullness = reader.ReadInt32();
-        MousePickupEnabled = reader.ReadBoolean();
-        MousePickupRange = reader.ReadInt32();
-        AutoPickupEnabled = reader.ReadBoolean();
-        AutoPickupRange = reader.ReadInt32();
-        SemiAutoPickupEnabled = reader.ReadBoolean();
-        SemiAutoPickupRange = reader.ReadInt32();
-
-        CanProduceBlackStone = reader.ReadBoolean();
-
-        Info = reader.ReadString();
-        Info1 = reader.ReadString();
-        Info2 = reader.ReadString();
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(MinimalFullness);
-        writer.Write(MousePickupEnabled);
-        writer.Write(MousePickupRange);
-        writer.Write(AutoPickupEnabled);
-        writer.Write(AutoPickupRange);
-        writer.Write(SemiAutoPickupEnabled);
-        writer.Write(SemiAutoPickupRange);
-
-        writer.Write(CanProduceBlackStone);
-
-        writer.Write(Info);
-        writer.Write(Info1);
-        writer.Write(Info2);
-    }
-}
-
-public class IntelligentCreatureItemFilter
-{
-    public bool PetPickupAll = true;
-    public bool PetPickupGold = false;
-    public bool PetPickupWeapons = false;
-    public bool PetPickupArmours = false;
-    public bool PetPickupHelmets = false;
-    public bool PetPickupBoots = false;
-    public bool PetPickupBelts = false;
-    public bool PetPickupAccessories = false;
-    public bool PetPickupOthers = false;
-
-    public ItemGrade PickupGrade = ItemGrade.None;
-
-    public IntelligentCreatureItemFilter()
-    {
-    }
-
-    public void SetItemFilter(int idx)
-    {
-        switch (idx)
-        {
-            case 0://all items
-                PetPickupAll = true;
-                PetPickupGold = false;
-                PetPickupWeapons = false;
-                PetPickupArmours = false;
-                PetPickupHelmets = false;
-                PetPickupBoots = false;
-                PetPickupBelts = false;
-                PetPickupAccessories = false;
-                PetPickupOthers = false;
-                break;
-            case 1://gold
-                PetPickupAll = false;
-                PetPickupGold = !PetPickupGold;
-                break;
-            case 2://weapons
-                PetPickupAll = false;
-                PetPickupWeapons = !PetPickupWeapons;
-                break;
-            case 3://armours
-                PetPickupAll = false;
-                PetPickupArmours = !PetPickupArmours;
-                break;
-            case 4://helmets
-                PetPickupAll = false;
-                PetPickupHelmets = !PetPickupHelmets;
-                break;
-            case 5://boots
-                PetPickupAll = false;
-                PetPickupBoots = !PetPickupBoots;
-                break;
-            case 6://belts
-                PetPickupAll = false;
-                PetPickupBelts = !PetPickupBelts;
-                break;
-            case 7://jewelry
-                PetPickupAll = false;
-                PetPickupAccessories = !PetPickupAccessories;
-                break;
-            case 8://others
-                PetPickupAll = false;
-                PetPickupOthers = !PetPickupOthers;
-                break;
-        }
-        if (PetPickupGold && PetPickupWeapons && PetPickupArmours && PetPickupHelmets && PetPickupBoots && PetPickupBelts && PetPickupAccessories && PetPickupOthers)
-        {
-            PetPickupAll = true;
-            PetPickupGold = false;
-            PetPickupWeapons = false;
-            PetPickupArmours = false;
-            PetPickupHelmets = false;
-            PetPickupBoots = false;
-            PetPickupBelts = false;
-            PetPickupAccessories = false;
-            PetPickupOthers = false;
-        }
-        else
-            if (!PetPickupGold && !PetPickupWeapons && !PetPickupArmours && !PetPickupHelmets && !PetPickupBoots && !PetPickupBelts && !PetPickupAccessories && !PetPickupOthers)
-            {
-                PetPickupAll = true;
-            }
-    }
-
-    public IntelligentCreatureItemFilter(BinaryReader reader)
-    {
-        PetPickupAll = reader.ReadBoolean();
-        PetPickupGold = reader.ReadBoolean();
-        PetPickupWeapons = reader.ReadBoolean();
-        PetPickupArmours = reader.ReadBoolean();
-        PetPickupHelmets = reader.ReadBoolean();
-        PetPickupBoots = reader.ReadBoolean();
-        PetPickupBelts = reader.ReadBoolean();
-        PetPickupAccessories = reader.ReadBoolean();
-        PetPickupOthers = reader.ReadBoolean();
-        //PickupGrade = (ItemGrade)reader.ReadByte();
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write(PetPickupAll);
-        writer.Write(PetPickupGold);
-        writer.Write(PetPickupWeapons);
-        writer.Write(PetPickupArmours);
-        writer.Write(PetPickupHelmets);
-        writer.Write(PetPickupBoots);
-        writer.Write(PetPickupBelts);
-        writer.Write(PetPickupAccessories);
-        writer.Write(PetPickupOthers);
-        //writer.Write((byte)PickupGrade);
-    }
-}
-
-public class ClientIntelligentCreature
-{
-    public IntelligentCreatureType PetType;
-    public int Icon;
-
-    public string CustomName;
-    public int Fullness;
-    public int SlotIndex;
-    public long ExpireTime;//in days
-    public long BlackstoneTime;
-    public long MaintainFoodTime;
-
-    public IntelligentCreaturePickupMode petMode = IntelligentCreaturePickupMode.SemiAutomatic;
-
-    public IntelligentCreatureRules CreatureRules;
-    public IntelligentCreatureItemFilter Filter;
-
-
-    public ClientIntelligentCreature()
-    {
-    }
-
-    public ClientIntelligentCreature(BinaryReader reader)
-    {
-        PetType = (IntelligentCreatureType)reader.ReadByte();
-        Icon = reader.ReadInt32();
-
-        CustomName = reader.ReadString();
-        Fullness = reader.ReadInt32();
-        SlotIndex = reader.ReadInt32();
-        ExpireTime = reader.ReadInt64();
-        BlackstoneTime = reader.ReadInt64();
-
-        petMode = (IntelligentCreaturePickupMode)reader.ReadByte();
-
-        CreatureRules = new IntelligentCreatureRules(reader);
-        Filter = new IntelligentCreatureItemFilter(reader);
-        Filter.PickupGrade = (ItemGrade)reader.ReadByte();
-        MaintainFoodTime = reader.ReadInt64();
-    }
-
-    public void Save(BinaryWriter writer)
-    {
-        writer.Write((byte)PetType);
-        writer.Write(Icon);
-
-        writer.Write(CustomName);
-        writer.Write(Fullness);
-        writer.Write(SlotIndex);
-        writer.Write(ExpireTime);
-        writer.Write(BlackstoneTime);
-
-        writer.Write((byte)petMode);
-
-        CreatureRules.Save(writer);
-        Filter.Save(writer);
-        writer.Write((byte)Filter.PickupGrade);
-        writer.Write(MaintainFoodTime);
-    }
-}
 
 
 public abstract class Packet
@@ -4578,22 +3769,6 @@ public abstract class Packet
                 return new C.UseItem();
             case (short)ClientPacketIds.DropItem:
                 return new C.DropItem();
-            case (short)ClientPacketIds.DepositRefineItem:
-                return new C.DepositRefineItem();
-            case (short)ClientPacketIds.RetrieveRefineItem:
-                return new C.RetrieveRefineItem();
-            case (short)ClientPacketIds.RefineCancel:
-                return new C.RefineCancel();
-            case (short)ClientPacketIds.RefineItem:
-                return new C.RefineItem();
-            case (short)ClientPacketIds.CheckRefine:
-                return new C.CheckRefine();
-            case (short)ClientPacketIds.ReplaceWedRing:
-                return new C.ReplaceWedRing();
-            case (short)ClientPacketIds.DepositTradeItem:
-                return new C.DepositTradeItem();
-            case (short)ClientPacketIds.RetrieveTradeItem:
-                return new C.RetrieveTradeItem();
             case (short)ClientPacketIds.DropGold:
                 return new C.DropGold();
             case (short)ClientPacketIds.PickUp:
@@ -4604,18 +3779,12 @@ public abstract class Packet
                 return new C.ChangeAMode();
             case (short)ClientPacketIds.ChangePMode:
                 return new C.ChangePMode();
-            case (short)ClientPacketIds.ChangeTrade:
-                return new C.ChangeTrade();
             case (short)ClientPacketIds.Attack:
                 return new C.Attack();
-            case (short)ClientPacketIds.RangeAttack:
-                return new C.RangeAttack();
             case (short)ClientPacketIds.Harvest:
                 return new C.Harvest();
             case (short)ClientPacketIds.CallNPC:
                 return new C.CallNPC();
-            case (short)ClientPacketIds.TalkMonsterNPC:
-                return new C.TalkMonsterNPC();
             case (short)ClientPacketIds.BuyItem:
                 return new C.BuyItem();
             case (short)ClientPacketIds.SellItem:
@@ -4642,134 +3811,12 @@ public abstract class Packet
                 return new C.TownRevive();
             case (short)ClientPacketIds.SpellToggle:
                 return new C.SpellToggle();
-            case (short)ClientPacketIds.ConsignItem:
-                return new C.ConsignItem();
-            case (short)ClientPacketIds.MarketSearch:
-                return new C.MarketSearch();
-            case (short)ClientPacketIds.MarketRefresh:
-                return new C.MarketRefresh();
-            case (short)ClientPacketIds.MarketPage:
-                return new C.MarketPage();
-            case (short)ClientPacketIds.MarketBuy:
-                return new C.MarketBuy();
-            case (short)ClientPacketIds.MarketGetBack:
-                return new C.MarketGetBack();
             case (short)ClientPacketIds.RequestUserName:
                 return new C.RequestUserName();
             case (short)ClientPacketIds.RequestChatItem:
                 return new C.RequestChatItem();
-            case (short)ClientPacketIds.EditGuildMember:
-                return new C.EditGuildMember();
-            case (short)ClientPacketIds.EditGuildNotice:
-                return new C.EditGuildNotice();
-            case (short)ClientPacketIds.GuildInvite:
-                return new C.GuildInvite();
-            case (short)ClientPacketIds.GuildNameReturn:
-                return new C.GuildNameReturn();
-            case (short)ClientPacketIds.RequestGuildInfo:
-                return new C.RequestGuildInfo();
-            case (short)ClientPacketIds.GuildStorageGoldChange:
-                return new C.GuildStorageGoldChange();
-            case (short)ClientPacketIds.GuildStorageItemChange:
-                return new C.GuildStorageItemChange();
-            case (short)ClientPacketIds.GuildWarReturn:
-                return new C.GuildWarReturn();
-            case (short)ClientPacketIds.MarriageRequest:
-                return new C.MarriageRequest();
-            case (short)ClientPacketIds.MarriageReply:
-                return new C.MarriageReply();
-            case (short)ClientPacketIds.ChangeMarriage:
-                return new C.ChangeMarriage();
-            case (short)ClientPacketIds.DivorceRequest:
-                return new C.DivorceRequest();
-            case (short)ClientPacketIds.DivorceReply:
-                return new C.DivorceReply();
-            case (short)ClientPacketIds.AddMentor:
-                return new C.AddMentor();
-            case (short)ClientPacketIds.MentorReply:
-                return new C.MentorReply();
-            case (short)ClientPacketIds.AllowMentor:
-                return new C.AllowMentor();
-            case (short)ClientPacketIds.CancelMentor:
-                return new C.CancelMentor();
-            case (short)ClientPacketIds.TradeRequest:
-                return new C.TradeRequest();
-            case (short)ClientPacketIds.TradeReply:
-                return new C.TradeReply();
-            case (short)ClientPacketIds.TradeGold:
-                return new C.TradeGold();
-            case (short)ClientPacketIds.TradeConfirm:
-                return new C.TradeConfirm();
-            case (short)ClientPacketIds.TradeCancel:
-                return new C.TradeCancel();
             case (short)ClientPacketIds.EquipSlotItem:
                 return new C.EquipSlotItem();
-            case (short)ClientPacketIds.FishingCast:
-                return new C.FishingCast();
-            case (short)ClientPacketIds.FishingChangeAutocast:
-                return new C.FishingChangeAutocast();
-            case (short)ClientPacketIds.AcceptQuest:
-                return new C.AcceptQuest();
-            case (short)ClientPacketIds.FinishQuest:
-                return new C.FinishQuest();
-            case (short)ClientPacketIds.AbandonQuest:
-                return new C.AbandonQuest();
-            case (short)ClientPacketIds.ShareQuest:
-                return new C.ShareQuest();
-            case (short)ClientPacketIds.AcceptReincarnation:
-                return new C.AcceptReincarnation();
-            case (short)ClientPacketIds.CancelReincarnation:
-                return new C.CancelReincarnation();
-            case (short)ClientPacketIds.CombineItem:
-                return new C.CombineItem();
-            case (short)ClientPacketIds.SetConcentration:
-                return new C.SetConcentration();
-			case (short)ClientPacketIds.AwakeningNeedMaterials:
-                return new C.AwakeningNeedMaterials();
-            case (short)ClientPacketIds.AwakeningLockedItem:
-                return new C.AwakeningLockedItem();
-            case (short)ClientPacketIds.Awakening:
-                return new C.Awakening();
-            case (short)ClientPacketIds.DisassembleItem:
-                return new C.DisassembleItem();
-            case (short)ClientPacketIds.DowngradeAwakening:
-                return new C.DowngradeAwakening();
-            case (short)ClientPacketIds.ResetAddedItem:
-                return new C.ResetAddedItem();
-            case (short)ClientPacketIds.SendMail:
-                return new C.SendMail();
-            case (short)ClientPacketIds.ReadMail:
-                return new C.ReadMail();
-            case (short)ClientPacketIds.CollectParcel:
-                return new C.CollectParcel();
-            case (short)ClientPacketIds.DeleteMail:
-                return new C.DeleteMail();
-            case (short)ClientPacketIds.LockMail:
-                return new C.LockMail();
-            case (short)ClientPacketIds.MailLockedItem:
-                return new C.MailLockedItem();
-            case (short)ClientPacketIds.MailCost:
-                return new C.MailCost();
-            case (short)ClientPacketIds.UpdateIntelligentCreature://IntelligentCreature
-                return new C.UpdateIntelligentCreature();
-            case (short)ClientPacketIds.IntelligentCreaturePickup://IntelligentCreature
-                return new C.IntelligentCreaturePickup();
-            case (short)ClientPacketIds.AddFriend:
-                return new C.AddFriend();
-            case (short)ClientPacketIds.RemoveFriend:
-                return new C.RemoveFriend();
-            case (short)ClientPacketIds.RefreshFriends:
-                return new C.RefreshFriends();
-            case (short)ClientPacketIds.AddMemo:
-                return new C.AddMemo();
-            case (short)ClientPacketIds.GuildBuffUpdate:
-                return new C.GuildBuffUpdate();
-            case (short)ClientPacketIds.GameshopBuy:
-                return new C.GameshopBuy();
-            case (short)ClientPacketIds.NPCConfirmInput:
-                return new C.NPCConfirmInput();
-            case (short)ClientPacketIds.ReportIssue:
-                return new C.ReportIssue();
             default:
                 return null;
         }
